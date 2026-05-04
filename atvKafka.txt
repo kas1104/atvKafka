@@ -1,0 +1,46 @@
+//Topico Pedidos
+C:\Kafka\kafka_2.13-4.2.0>.\bin\windows\kafka-topics.bat --create --topic pedidos --bootstrap-server localhost:9092,localhost:9094 --partitions 4 --replication-factor 2
+2026-05-04T19:19:57.393699900Z main ERROR Reconfiguration failed: No configuration found for '2c7b84de' at 'null' in 'null'
+Created topic pedidos.
+
+C:\Kafka\kafka_2.13-4.2.0>.\bin\windows\kafka-topics.bat --describe --topic pedidos --bootstrap-server localhost:9092
+2026-05-04T19:20:04.003249600Z main ERROR Reconfiguration failed: No configuration found for '2c7b84de' at 'null' in 'null'
+Topic: pedidos  TopicId: Uttkek3gRiCaGwZyXfFrjQ PartitionCount: 4       ReplicationFactor: 2    Configs: min.insync.replicas=1
+        Topic: pedidos  Partition: 0    Leader: 1       Replicas: 1,2   Isr: 1,2        Elr:    LastKnownElr:
+        Topic: pedidos  Partition: 1    Leader: 2       Replicas: 2,1   Isr: 2,1        Elr:    LastKnownElr:
+        Topic: pedidos  Partition: 2    Leader: 1       Replicas: 1,2   Isr: 1,2        Elr:    LastKnownElr:
+        Topic: pedidos  Partition: 3    Leader: 2       Replicas: 2,1   Isr: 2,1        Elr:    LastKnownElr:
+
+C:\Kafka\kafka_2.13-4.2.0>.\bin\windows\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic pedidos --from-beginning
+2026-05-04T19:29:09.363242300Z main ERROR Reconfiguration failed: No configuration found for '2c7b84de' at 'null' in 'null'
+Quentinha de alcatra
+Misto de picanha 1kg
+
+
+//Topico Nota
+
+C:\Kafka\kafka_2.13-4.2.0>.\bin\windows\kafka-topics.bat --describe --topic pedidos --bootstrap-server localhost:9092
+2026-05-04T19:20:04.003249600Z main ERROR Reconfiguration failed: No configuration found for '2c7b84de' at 'null' in 'null'
+Topic: pedidos  TopicId: Uttkek3gRiCaGwZyXfFrjQ PartitionCount: 4       ReplicationFactor: 2    Configs: min.insync.replicas=1
+        Topic: pedidos  Partition: 0    Leader: 1       Replicas: 1,2   Isr: 1,2        Elr:    LastKnownElr:
+        Topic: pedidos  Partition: 1    Leader: 2       Replicas: 2,1   Isr: 2,1        Elr:    LastKnownElr:
+        Topic: pedidos  Partition: 2    Leader: 1       Replicas: 1,2   Isr: 1,2        Elr:    LastKnownElr:
+        Topic: pedidos  Partition: 3    Leader: 2       Replicas: 2,1   Isr: 2,1        Elr:    LastKnownElr:
+
+C:\Kafka\kafka_2.13-4.2.0>.\bin\windows\kafka-topics.bat --create --topic nota --bootstrap-server localhost:9092
+2026-05-04T19:20:58.982324500Z main ERROR Reconfiguration failed: No configuration found for '2c7b84de' at 'null' in 'null'
+Created topic nota.
+
+C:\Kafka\kafka_2.13-4.2.0>.\bin\windows\kafka-topics.bat --describe --topic nota --bootstrap-server localhost:9092
+2026-05-04T19:21:10.330221800Z main ERROR Reconfiguration failed: No configuration found for '2c7b84de' at 'null' in 'null'
+Topic: nota     TopicId: XBm7cYFLTSO9foc0DFWl7A PartitionCount: 4       ReplicationFactor: 1    Configs: min.insync.replicas=1
+        Topic: nota     Partition: 0    Leader: 2       Replicas: 2     Isr: 2  Elr:    LastKnownElr:
+        Topic: nota     Partition: 1    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr:
+        Topic: nota     Partition: 2    Leader: 2       Replicas: 2     Isr: 2  Elr:    LastKnownElr:
+        Topic: nota     Partition: 3    Leader: 1       Replicas: 1     Isr: 1  Elr:    LastKnownElr:
+
+C:\Kafka\kafka_2.13-4.2.0>.\bin\windows\kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic nota --from-beginning
+2026-05-04T19:33:37.844692800Z main ERROR Reconfiguration failed: No configuration found for '2c7b84de' at 'null' in 'null'
+Quentinha de Alcatra - 22.00
+Misto de picanha 1kg - 180.00
+Total: 202.00 Cliente: Jorge
